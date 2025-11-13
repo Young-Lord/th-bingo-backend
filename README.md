@@ -1,3 +1,5 @@
+Java 17。
+
 # th-bingo
 
 ![](https://img.shields.io/github/languages/top/CuteReimu/th-bingo "语言")
