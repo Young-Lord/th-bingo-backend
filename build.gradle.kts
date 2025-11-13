@@ -19,9 +19,9 @@ repositories {
 dependencies {
     implementation("io.netty:netty-all:4.2.3.Final")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0")
-    implementation("org.apache.logging.log4j:log4j-api:2.25.1")
+    implementation("org.apache.logging.log4j:log4j-api:2.25.2")
     implementation("org.apache.logging.log4j:log4j-api-kotlin:1.5.0")
-    implementation("org.apache.logging.log4j:log4j-core:2.25.1")
+    implementation("org.apache.logging.log4j:log4j-core:2.25.2")
     implementation("org.jetbrains.kotlin:kotlin-reflect:2.2.0")
     implementation("org.apache.poi:poi-ooxml:5.4.1")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2")
