@@ -101,7 +101,7 @@ object SpellConfig {
     private fun get(type: Int): Map<Int, Map<Boolean, Map<String, List<Spell>>>> {
         val config = cache[type] ?: throw IllegalArgumentException("不支持的比赛类型")
         val files = File(".").listFiles()?.filter { file ->
-            file.extension == "xlsx" && !file.name.startsWith("log")
+            file.extension == "xlsx" && !file.name.startsWith("log") && !file.name.startsWith("~") && !file.name.startsWith(".")
         }?.ifEmpty { null } ?: throw HandlerException("找不到符卡文件")
         var md5sum: HashSet<String>? = hashSetOf()
         files.all { file ->
