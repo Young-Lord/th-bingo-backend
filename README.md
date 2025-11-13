@@ -1,5 +1,9 @@
 Java 17。
 
+运行目录下面需要有个 标准&bp赛题库评分（v7.9.13）.xlsx 。
+
+Fork from https://github.com/CuteReimu/th-bingo
+
 # th-bingo
 
 ![](https://img.shields.io/github/languages/top/CuteReimu/th-bingo "语言")
